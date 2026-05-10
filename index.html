@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BikePlay</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- TOP -->
+  <div class="topbar">
+    <div id="clock">00:00</div>
+
+    <div class="status">
+      <span id="battery">100%</span>
+    </div>
+  </div>
+
+  <!-- SPEED -->
+  <div class="speedBox">
+
+    <div class="speed" id="speed">
+      0
+    </div>
+
+    <div class="kmh">
+      KM/H
+    </div>
+
+  </div>
+
+  <!-- MAP -->
+  <div class="map">
+    <iframe
+      src="https://maps.google.com/maps?q=Hamburg&z=13&output=embed">
+    </iframe>
+  </div>
+
+  <!-- MUSIC -->
+  <div class="music">
+
+    <h2>Night Ride</h2>
+
+    <div class="buttons">
+      <button onclick="prevSong()">⏮</button>
+      <button onclick="playMusic()" id="playBtn">▶</button>
+      <button onclick="nextSong()">⏭</button>
+    </div>
+
+  </div>
+
+  <!-- INFO -->
+  <div class="cards">
+
+    <div class="card">
+      <h1 id="temp">23°</h1>
+      <p>Temp</p>
+    </div>
+
+    <div class="card">
+      <h1>GPS</h1>
+      <p>ONLINE</p>
+    </div>
+
+    <div class="card">
+      <h1 id="timeSmall">--</h1>
+      <p>TIME</p>
+    </div>
+
+  </div>
+
+</div>
+
+<audio
+id="audio"
+src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
